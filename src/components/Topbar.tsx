@@ -1,7 +1,7 @@
 'use client';
 import React, { useState } from 'react';
 
-import { Menu, PanelLeftClose, PanelLeft, Search, Bell, Shield } from 'lucide-react';
+import { Menu, PanelLeftClose, PanelLeft, Search, Shield } from 'lucide-react';
 
 import ThemeSwitcher from './ThemeSwitcher';
 
@@ -63,11 +63,6 @@ export default function Topbar({ onMenuClick, onSidebarToggle, sidebarCollapsed 
           <span>Vault Secure</span>
         </div>
 
-        {/* Notifications */}
-        <button className="relative p-2 rounded-lg hover:bg-white/10 transition-colors">
-          <Bell size={18} style={{ color: 'var(--muted-foreground)' }} />
-          <span className="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-danger" />
-        </button>
 
         {/* Theme switcher */}
         <ThemeSwitcher />
